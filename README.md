@@ -16,3 +16,7 @@ Once you have all the data set (`"./data/allBehaviouralData2.csv"`), you can dra
 ## Parameter recovery test
 - Synthetic data are generated in `parameterRecovery/parameterRecoverySimulation.nb`
 - Then, you can fit the computational model using `parameterRecovery/model_UNC6_sReduc_annealing_fitting_for_sim.R`.
+
+## License
+Code: MIT (see LICENSE). Data: CC BY 4.0 (see LICENSE-DATA).
+Please cite Toyokawa, Whalen & Laland (2019) Nature Human Behaviour when using the data.
